@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polymarket-kalshi-orderbook-arb"
+version = "1.0.0"
+description = "Zero-dependency Python CLI for live Polymarket x Kalshi orderbook VWAP arbitrage & 4-venue perp funding carry."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+arb-scanner = "arb_scanner:main"
